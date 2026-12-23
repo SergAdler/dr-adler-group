@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr.Adler Group — Наука естественного омоложения и активного долголетия</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#" class="brand">
+      <img src="assets/logo.png" onerror="this.src='assets/logo-fallback.svg'" alt="Dr.Adler Group Logo" />
+      <div>
+        <span class="brand-title">DR.ADLER GROUP</span>
+        <span class="brand-sub" data-i18n="brand_sub">Longevity, Biomechanics &amp; R&amp;D</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#directions" data-i18n="nav_directions">Направления</a>
+      <a href="#agenhack" data-i18n="nav_agenhack">Экосистема AgenHack</a>
+      <a href="#science" data-i18n="nav_science">Научный подход</a>
+      <a href="#contact" data-i18n="nav_contact">Партнёрам</a>
+    </nav>
+    <div class="lang-switch">
+      <button class="lang-btn active" id="btn-ru" onclick="setLang('ru')">RU</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge" data-i18n="hero_badge">R&amp;D · LONGEVITY · BIOMECHANICS · WELLNESS</span>
+      <h1 data-i18n="hero_title">Наука естественного омоложения и сохранения активного долголетия</h1>
+      <p data-i18n="hero_desc">
+        Международная научно-исследовательская и оздоровительная группа Dr.Adler объединяет клинический опыт нейрохирургии, ИИ-диагностику биологического возраста AgenHack, биомеханические изделия с балтийским янтарём, нутрицевтику и двигательные практики — чтобы каждый мог оставаться в строю.
+      </p>
+      <div class="btn-group">
+        <a href="#directions" class="btn-primary" data-i18n="hero_btn1">Исследовать разработки</a>
+        <a href="#contact" class="btn-outline" data-i18n="hero_btn2">Научное и B2B-сотрудничество</a>
+      </div>
+    </div>
+    <div class="hero-emblem">
+      <img src="assets/logo.png" onerror="this.src='assets/logo-fallback.svg'" alt="Dr.Adler Group Emblem" />
+    </div>
+  </div>
+</section>
+
+<section id="directions">
+  <div class="container">
+    <div class="sec-head">
+      <h2 data-i18n="dir_title">Ключевые направления Dr.Adler Group</h2>
+      <p data-i18n="dir_sub">Комплексная система поддержки ресурса организма на уровне клеток, тканей, биомеханики и нейромышечного контроля</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card" id="agenhack">
+        <div class="card-icon">🧬</div>
+        <h3 data-i18n="c1_title">Цифровая экосистема AgenHack</h3>
+        <p data-i18n="c1_desc">Аналитические ИИ-модули оценки функционального и тканевого возраста: экспресс-чекап SelfAge (5 минут без приборов) и ультразвуковая морфометрия SonoAge с расчётом ресурса органов.</p>
+        <a href="https://github.com" target="_blank" class="card-link" data-i18n="c1_link">Модуль SelfAge на GitHub →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔶</div>
+        <h3 data-i18n="c2_title">Янтарный пояс-корсет и биомеханика</h3>
+        <p data-i18n="c2_desc">Инновационный ортопедический пояс-корсет с вставками натурального балтийского янтаря. Разработан с учётом нейрохирургической биомеханики для мягкой стабилизации поясничного отдела и комфорта спины.</p>
+        <a href="#contact" class="card-link" data-i18n="c2_link">Запросить спецификацию →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🥋</div>
+        <h3 data-i18n="c3_title">Авторская ЛФК, фитнес и оздоровительное карате</h3>
+        <p data-i18n="c3_desc">Программы лечебной физкультуры, функционального тренинга и лечебно-оздоровительного карате для любого возраста: тренировка координации, вестибулярного аппарата, силы кора и нейропластичности.</p>
+        <a href="#contact" class="card-link" data-i18n="c3_link">Узнать о программах →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚗️</div>
+        <h3 data-i18n="c4_title">Нутрицевтика, препараты и БАДы</h3>
+        <p data-i18n="c4_desc">Научно обоснованные нутрицевтические комплексы и протоколы клеточной поддержки, направленные на защиту коллагена от гликирования, метаболический баланс и восполнение дефицитов.</p>
+        <a href="#contact" class="card-link" data-i18n="c4_link">Линейка разработок →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌿</div>
+        <h3 data-i18n="c5_title">Лечебные и оздоровительные чаи</h3>
+        <p data-i18n="c5_desc">Авторские фитосборы на основе проверенных растительных компонентов для мягкой поддержки сосудистого тонуса, антиоксидантной защиты, детоксикации и восстановления после нагрузок.</p>
+        <a href="#contact" class="card-link" data-i18n="c5_link">Фитоколлекция →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔬</div>
+        <h3 data-i18n="c6_title">Научные изыскания и образ жизни</h3>
+        <p data-i18n="c6_desc">Исследования механизмов старения, разработка персонализированных протоколов долголетия и внедрение доказательных инструментов самоконтроля в повседневную практику.</p>
+        <a href="#science" class="card-link" data-i18n="c6_link">Подробнее о методологии →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="science">
+  <div class="container">
+    <div class="founder-box">
+      <h2 data-i18n="sci_title">Научный фундамент и миссия основателя</h2>
+      <p data-i18n="sci_p1">
+        Инициатор группы — практикующий врач-нейрохирург, доктор медицинских наук, профессор с многолетним опытом клинической работы и международных научных контактов.
+      </p>
+      <p data-i18n="sci_p2">
+        Наша цель — перевести фокус с борьбы с последствиями болезней на раннюю оценку резервов организма, биомеханическую защиту позвоночника, грамотную нутрицевтику и регулярную двигательную практику.
+      </p>
+      <div class="pillars">
+        <div class="pillar"><strong data-i18n="pil1_t">Измеримость</strong><span data-i18n="pil1_d">Объективная оценка прогресса через алгоритмы AgenHack</span></div>
+        <div class="pillar"><strong data-i18n="pil2_t">Синергия</strong><span data-i18n="pil2_d">Синтез биомеханики, фитотерапии и движения</span></div>
+        <div class="pillar"><strong data-i18n="pil3_t">Доступность</strong><span data-i18n="pil3_d">Инструменты, помогающие оставаться в строю каждый день</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <h2 style="font-family:Georgia,serif; margin-bottom:10px;" data-i18n="cnt_title">Открыты к научному и партнёрскому диалогу</h2>
+      <p style="color:var(--text-muted);" data-i18n="cnt_desc">
+        Приглашаем к сотрудничеству исследовательские центры, клиники превентивной медицины, производителей нутрицевтики, велнес-проекты и коллег.
+      </p>
+      <div class="contact-actions">
+        <a href="https://github.com/SergAdler" target="_blank" class="btn-primary">GitHub: SergAdler</a>
+        <a href="mailto:info@dradler.group" class="btn-outline" data-i18n="cnt_mail">Написать письмо (R&amp;D / B2B)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="disclaimer" data-i18n="disclaimer_text">
+      <strong>Важное правовое уведомление (Legal &amp; Medical Disclaimer):</strong> Все материалы, программные продукты (включая экосистему AgenHack), оздоровительные методики, изделия и нутрицевтические разработки, представленные на сайте Dr.Adler Group, носят исключительно научно-исследовательский, образовательный и оздоровительный (wellness) характер. Информация на сайте не является медицинской услугой, телемедицинской консультацией, постановкой диагноза или назначением лечения и не формирует отношений «врач — пациент». Перед началом любой программы тренировок, применением изделий или добавок проконсультируйтесь с лицензированным врачом в вашей юрисдикции.
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dr.Adler Group. All rights reserved.</span>
+      <span>Kaliningrad · International Longevity &amp; Wellness R&amp;D</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

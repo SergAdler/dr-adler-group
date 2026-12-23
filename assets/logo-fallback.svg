@@ -1,0 +1,6 @@
+<svg xmlns="http://w3.org" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="94" fill="#F5EFE2" stroke="#132C40" stroke-width="5"/>
+  <circle cx="100" cy="100" r="64" fill="#FCE2A6" stroke="#D4962A" stroke-width="5"/>
+  <text x="100" y="108" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="26" fill="#132C40">DR.ADLER</text>
+  <text x="100" y="130" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#132C40">GROUP</text>
+</svg>
