@@ -140,3 +140,21 @@ footer {
   .nav-links { display: none; }
   .hero-emblem img { width: 200px; height: 200px; }
 }
+
+/* QR & Share Block */
+.contact-flex {
+  display: flex; flex-wrap: wrap; justify-content: space-between;
+  align-items: center; gap: 28px; text-align: left;
+}
+.contact-info { flex: 1 1 380px; }
+.contact-info .contact-actions { justify-content: flex-start; }
+.qr-panel {
+  flex: 0 0 190px; text-align: center; background: var(--cream);
+  border: 2px solid var(--amber); border-radius: 12px; padding: 14px;
+}
+.qr-panel img { width: 145px; height: 145px; border-radius: 6px; display: block; margin: 0 auto 8px; }
+.qr-panel span { font-size: 11.5px; font-weight: 700; color: var(--navy); display: block; }
+@media (max-width: 680px) {
+  .contact-flex { justify-content: center; text-align: center; }
+  .contact-info .contact-actions { justify-content: center; }
+}

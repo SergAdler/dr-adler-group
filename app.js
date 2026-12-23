@@ -87,6 +87,8 @@ const translations = {
     cnt_title: "Open to Scientific & B2B Collaboration",
     cnt_desc: "We welcome partnerships with research institutions, preventive wellness centers, nutraceutical manufacturers, and fellow innovators worldwide.",
     cnt_mail: "Send R&D / Partnership Inquiry",
+    cnt_qr_btn: "Download QR Code",
+    qr_caption: "Scan with phone camera to open portal",
     disclaimer_text: "<strong>Important Legal &amp; Medical Disclaimer:</strong> All materials, digital tools (including the AgenHack ecosystem), wellness programs, biomechanical products, and nutraceutical formulations presented by Dr.Adler Group are provided strictly for educational, scientific research, and general wellness purposes. Nothing on this website constitutes medical advice, telemedicine consultation, clinical diagnosis, or medical treatment, nor does it establish a doctor-patient relationship. Always consult a licensed physician in your jurisdiction before starting any exercise, wellness, or supplement regimen."
   }
 };
